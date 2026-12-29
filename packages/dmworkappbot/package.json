@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@octo/base": "workspace:*",
-    "wukongimjssdk": "^1.3.5"
+    "wukongimjssdk": "^1.4.0"
   },
   "devDependencies": {
     "react": "^17.0.2",
